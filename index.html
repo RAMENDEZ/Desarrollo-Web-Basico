@@ -42,7 +42,7 @@
 
     <div class="clearfix"></div>
 
-    <div>
+    <div class="main-content-wrapper">
         <section id="contenido">
 
             <div class="hero-intro">
@@ -103,6 +103,44 @@
 
         <div class="clearfix"></div>
     </div>
+
+    <section id="contacto">
+        <div class="hero-intro">
+            <h2>Contacta con <span>nosotros</span></h2>
+            <p>¿Tienes alguna duda o quieres colaborar con El Rincón del Juego?</p>
+        </div>
+
+        <div class="form-container">
+            <form action="#" method="POST" onsubmit="return false;">
+                <div class="form-group">
+                    <label for="nombre">Nombre Gamer:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. MasterChief_99" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correo Electrónico:</label>
+                    <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="asunto">Asunto:</label>
+                    <select id="asunto" name="asunto">
+                        <option value="sugerencia">Sugerencia de juego</option>
+                        <option value="error">Reportar un error</option>
+                        <option value="publicidad">Publicidad / Colaboración</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Tu mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe aquí tu mensaje..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-buscar" style="width: 100%; margin-top: 10px;">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
 
     <footer>
         El Rincón del Juego &copy; 2026

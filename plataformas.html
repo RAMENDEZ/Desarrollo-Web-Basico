@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Rincón del Juego — Plataformas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;600;700&family=Crimson+Pro:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="contenedor">
+
+    <header>
+        <div class="header-logo-wrap">
+            <img src="Logo.png" alt="Logo de El Rincón del Juego" class="header-logo">
+        </div>
+        <h1 class="site-title">El Rincón del Juego</h1>
+        <p class="site-subtitle">Explora los próximos lanzamientos del mundo gamer</p>
+        <div class="header-mini-card" aria-label="Información del clima">
+            <div class="mini-top">
+                <span class="mini-weather-icon" aria-hidden="true">☀️</span>
+                <span class="mini-label" data-weather-label>Clima</span>
+            </div>
+            <div class="mini-main">
+                <strong class="mini-temp" data-temp>28°C</strong>
+                <span class="mini-time" data-time>00:00</span>
+            </div>
+            <span class="mini-meta" data-date>Actualizando...</span>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="pc.html">PC</a></li>
+            <li><a href="android.html">Android</a></li>
+            <li><a href="accion.html">Acción</a></li>
+            <li><a href="plataformas.html" class="active">Plataformas</a></li>
+        </ul>
+    </nav>
+
+    <div class="clearfix"></div>
+
+    <div>
+        <section id="contenido">
+
+            <a href="index.html" class="btn-inicio">
+                <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                Volver a Inicio
+            </a>
+            <div class="section-label">Próximos lanzamientos — Género Plataformas</div>
+
+            <article class="articulos">
+                <div class="meta">
+                    <span class="tag">🍄 Plataformas</span>
+                    <span class="launch-date">Q1 2026</span>
+                </div>
+                <h2>Astro Bot — Niveles Bonus</h2>
+                <img src="images/astrobot.jpeg" alt="Astro Bot" class="game-image">
+                <p>Astro Bot, ganador del GOTY 2024, expande su universo con packs de niveles gratuitos que incluyen nuevos robots basados en celebridades. Las mecánicas aprovechan al máximo el controlador DualSense, con vibraciones y retroalimentación háptica inmersiva. Explora mundos que rinden homenaje a décadas de juegos de PlayStation, con puzzles desafiantes y plataformas innovadoras. El juego combina acción rápida con exploración, ofreciendo una experiencia familiar pero fresca. Con gráficos vibrantes y un diseño de niveles creativo, Astro Bot continúa deleitando a los fans de plataformas. Disponible para PS5, con actualizaciones gratuitas en Q1 2026.</p>
+            </article>
+
+            <article class="articulos">
+                <div class="meta">
+                    <span class="tag">🍄 Plataformas — Indie</span>
+                    <span class="launch-date">Q2 2026</span>
+                </div>
+                <h2>Ori and the Will of the Wisps II</h2>
+                <img src="images/ori.jpeg" alt="Ori and the Will of the Wisps II" class="game-image">
+                <p>Ori and the Will of the Wisps II es la secuela no oficial del aclamado platformer Ori and the Will of the Wisps, desarrollado por Moon Studios. Introduce un nuevo bioma de tundra cristalina lleno de peligros y secretos. El sistema de combate se expande con nuevas habilidades y armas espirituales. La banda sonora, compuesta por Gareth Coker, promete eclipsar al original con melodías emotivas. Los jugadores explorarán un mundo vasto, resolviendo puzzles ambientales y enfrentando jefes épicos. Con un estilo artístico metroidvania, Ori II ofrece una narrativa profunda sobre la conexión con la naturaleza. Ideal para fans de aventuras emocionales y plataformas desafiantes. Lanzamiento previsto para Q2 2026.</p>
+            </article>
+
+            <article class="articulos">
+                <div class="meta">
+                    <span class="tag">🍄 Plataformas — 3D</span>
+                    <span class="launch-date">Ya disponible</span>
+                </div>
+                <h2>Ratchet & Clank: Rift Apart</h2>
+                <img src="images/Ratchet.webp" alt="Ratchet & Clank" class="game-image">
+                <p>Ratchet & Clank: Rift Apart es un juego de plataformas 3D desarrollado por Insomniac Games, lanzado originalmente en 2021 para PS5. Los jugadores viajan a través de dimensiones usando el dispositivo de ruptura dimensional, explorando mundos variados y coloridos llenos de vida. El combate combina disparos precisos, saltos de plataformas desafiantes y puzzles ingeniosos, con una amplia variedad de armas locas y gadgets divertidos. Incluye modo cooperativo local para jugar con amigos, gráficos impresionantes con ray tracing y una historia humorística centrada en la amistad y la aventura intergaláctica. Con niveles diseñados para aprovechar al máximo el controlador DualSense, ofrece una experiencia inmersiva y frenética. Ideal para fans de plataformas clásicas con toques modernos y acción explosiva. Ya disponible en PS5.</p>
+            </article>
+
+        </section>
+
+        <aside>
+            <h2>Buscar</h2>
+            <form class="search-wrap" onsubmit="return false;">
+                <input type="text" placeholder="Buscar juego..." autocomplete="off">
+                <button class="btn-buscar" type="submit">Buscar</button>
+                <ul class="search-suggestions" aria-label="Sugerencias de videojuegos"></ul>
+            </form>
+
+            <h2>En el radar</h2>
+            <ul class="aside-list">
+                <li><a href="index.html#elden-ring-nightreign"><strong>Elden Ring Nightreign</strong><span>Co-op roguelike · Q2 2026</span></a></li>
+                <li><a href="index.html#ghost-yotei"><strong>Ghost of Yōtei</strong><span>Aventura · 2026</span></a></li>
+                <li><a href="pc.html#hollow-knight-silksong"><strong>Hollow Knight: Silksong</strong><span>Indie · TBD</span></a></li>
+                <li><a href="accion.html#marathon"><strong>Marathon</strong><span>Shooter · Q3 2026</span></a></li>
+                <li><a href="pc.html#fable"><strong>Fable</strong><span>RPG · 2026</span></a></li>
+            </ul>
+        </aside>
+
+        <div class="clearfix"></div>
+    </div>
+
+    <footer>
+        El Rincón del Juego &copy; 2026
+    </footer>
+
+</div>
+
+<script src="complementos.js"></script>
+</body>
+</html>

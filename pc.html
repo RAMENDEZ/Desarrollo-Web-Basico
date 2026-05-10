@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Rincón del Juego — PC</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;600;700&family=Crimson+Pro:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="contenedor">
+
+    <header>
+        <div class="header-logo-wrap">
+            <img src="images/Logo.png" alt="Logo de El Rincón del Juego" class="header-logo">
+        </div>
+        <h1 class="site-title">El Rincón del Juego</h1>
+        <p class="site-subtitle">Explora los próximos lanzamientos del mundo gamer</p>
+        <div class="header-mini-card" aria-label="Información del clima">
+            <div class="mini-top">
+                <span class="mini-weather-icon" aria-hidden="true">☀️</span>
+                <span class="mini-label" data-weather-label>Clima</span>
+            </div>
+            <div class="mini-main">
+                <strong class="mini-temp" data-temp>28°C</strong>
+                <span class="mini-time" data-time>00:00</span>
+            </div>
+            <span class="mini-meta" data-date>Actualizando...</span>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="pc.html" class="active">PC</a></li>
+            <li><a href="android.html">Android</a></li>
+            <li><a href="accion.html">Acción</a></li>
+            <li><a href="plataformas.html">Plataformas</a></li>
+        </ul>
+    </nav>
+
+    <div class="clearfix"></div>
+
+    <div>
+        <section id="contenido">
+
+            <a href="index.html" class="btn-inicio">
+                <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                Volver a Inicio
+            </a>
+            <div class="section-label">Próximos lanzamientos — PC</div>
+
+            <article class="articulos">
+                <div class="meta">
+                    <span class="tag">🖥️ PC — Steam</span>
+                    <span class="launch-date">Q1 2026</span>
+                </div>
+                <h2>Avowed</h2>
+                <img src="images/avowed.jpeg" alt="Avowed" class="game-image">
+                <p>Avowed es un RPG de acción en primera persona desarrollado por Obsidian Entertainment, ambientado en el vasto universo de Pillars of Eternity. Los jugadores explorarán un mundo rico y detallado, lleno de magia, criaturas míticas y conflictos políticos. El combate combina elementos de acción rápida con estrategia, permitiendo el uso de hechizos, armas y habilidades especiales. Las decisiones del jugador tendrán un impacto profundo en la historia y el mundo, creando múltiples caminos y finales. Con gráficos impresionantes y una narrativa inmersiva, Avowed promete ser una experiencia épica para los fans de los RPG clásicos. Además, incluye elementos de crafting, exploración abierta y alianzas con facciones diversas. El juego se lanza en Q1 2026 y está disponible en Steam.</p>
+            </article>
+
+            <article class="articulos" id="hollow-knight-silksong">
+                <div class="meta">
+                    <span class="tag">🖥️ PC — Steam</span>
+                    <span class="launch-date">Q2 2026</span>
+                </div>
+                <h2>Hollow Knight: Silksong</h2>
+                <img src="images/silksong.jpeg" alt="Hollow Knight: Silksong" class="game-image">
+                <p>Hollow Knight: Silksong es la esperada secuela del aclamado metroidvania Hollow Knight, desarrollado por Team Cherry. En esta entrega, los jugadores controlan a Hornet, la hija del Rey Paladín y la Princesa Herrah la Bestia, en una nueva aventura llena de desafíos. Explora biomas completamente nuevos, como las tierras de Pharloom, con mecánicas renovadas de movimiento y combate. Enfréntate a cientos de enemigos únicos, resuelve puzzles intrincados y descubre secretos ocultos en un mundo subterráneo vasto y peligroso. La narrativa se profundiza en la mitología de Hallownest, revelando más sobre el pasado y el futuro del reino. Con un estilo artístico único, banda sonora memorable y dificultad ajustable, Silksong es ideal para fans de juegos de exploración y acción. Se espera su lanzamiento en Q2 2026.</p>
+            </article>
+
+            <article class="articulos" id="fable">
+                <div class="meta">
+                    <span class="tag">🖥️ PC — Epic / Steam</span>
+                    <span class="launch-date">2026</span>
+                </div>
+                <h2>Fable</h2>
+                <img src="images/Fable.jpeg" alt="Fable" class="game-image">
+                <p>Fable es el reinicio de la icónica saga de RPG de acción desarrollada por Playground Games, anteriormente conocidos por Forza Horizon. Ambientado en el mundo de Albion, los jugadores crean su propio héroe y emprenden una aventura épica llena de humor británico y decisiones morales. El mundo abierto permite explorar pueblos, bosques encantados y ciudades vibrantes, interactuando con NPCs de manera significativa. El sistema de consecuencias hace que cada elección afecte no solo la historia, sino también la apariencia y habilidades del personaje. Incluye combate dinámico, misiones secundarias divertidas y elementos de fantasía clásica como magia y criaturas míticas. Con gráficos de alta calidad y un enfoque en la narrativa ramificada, Fable ofrece una experiencia fresca y nostálgica. Disponible en Epic Games Store y Steam, se lanza en 2026.</p>
+            </article>
+
+        </section>
+
+        <aside>
+            <h2>Buscar</h2>
+            <form class="search-wrap" onsubmit="return false;">
+                <input type="text" placeholder="Buscar juego..." autocomplete="off">
+                <button class="btn-buscar" type="submit">Buscar</button>
+                <ul class="search-suggestions" aria-label="Sugerencias de videojuegos"></ul>
+            </form>
+
+            <h2>En el radar</h2>
+            <ul class="aside-list">
+                <li><a href="index.html#elden-ring-nightreign"><strong>Elden Ring Nightreign</strong><span>Co-op roguelike · Q2 2026</span></a></li>
+                <li><a href="index.html#ghost-yotei"><strong>Ghost of Yōtei</strong><span>Aventura · 2026</span></a></li>
+                <li><a href="pc.html#hollow-knight-silksong"><strong>Hollow Knight: Silksong</strong><span>Indie · TBD</span></a></li>
+                <li><a href="accion.html#marathon"><strong>Marathon</strong><span>Shooter · Q3 2026</span></a></li>
+                <li><a href="pc.html#fable"><strong>Fable</strong><span>RPG · 2026</span></a></li>
+            </ul>
+        </aside>
+
+        <div class="clearfix"></div>
+    </div>
+
+    <footer>
+        El Rincón del Juego &copy; 2026
+    </footer>
+
+</div>
+
+<script src="complementos.js"></script>
+</body>
+</html>

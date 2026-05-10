@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Rincón del Juego</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;600;700&family=Crimson+Pro:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="contenedor">
+
+    <header>
+        <div class="header-logo-wrap">
+            <img src="images/Logo.png" alt="Logo de El Rincón del Juego" class="header-logo">
+        </div>
+        <h1 class="site-title">El Rincón del Juego</h1>
+        <p class="site-subtitle">Explora los próximos lanzamientos del mundo gamer</p>
+        <div class="header-mini-card" aria-label="Información del clima">
+            <div class="mini-top">
+                <span class="mini-weather-icon" aria-hidden="true">☀️</span>
+                <span class="mini-label" data-weather-label>Clima</span>
+            </div>
+            <div class="mini-main">
+                <strong class="mini-temp" data-temp>28°C</strong>
+                <span class="mini-time" data-time>00:00</span>
+            </div>
+            <span class="mini-meta" data-date>Actualizando...</span>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html" class="active">Inicio</a></li>
+            <li><a href="pc.html">PC</a></li>
+            <li><a href="android.html">Android</a></li>
+            <li><a href="accion.html">Acción</a></li>
+            <li><a href="plataformas.html">Plataformas</a></li>
+        </ul>
+    </nav>
+
+    <div class="clearfix"></div>
+
+    <div>
+        <section id="contenido">
+
+            <div class="hero-intro">
+                <h2>Próximos <span>lanzamientos</span></h2>
+                <p>Tu guía de lo que está por llegar al mundo del gaming</p>
+            </div>
+            <div class="section-label">Destacados de la semana</div>
+
+            <article class="articulos" id="elden-ring-nightreign">
+                <div class="meta">
+                    <span class="tag">Multi-plataforma</span>
+                    <span class="launch-date">Próximo: Q2 2026</span>
+                </div>
+                <h2>⚔️ Elden Ring: Nightreign</h2>
+                <img src="images/eldenring.jpeg" alt="Elden Ring: Nightreign" class="game-image">
+                <p>Elden Ring: Nightreign es el spin-off cooperativo de FromSoftware, basado en el vasto universo de Elden Ring. Tres jugadores se unen para explorar un mundo roguelike que cambia con cada partida, enfrentando jefes imposibles y recolectando items raros. El combate combina mecánicas Souls-like con elementos cooperativos, requiriendo coordinación y reflejos rápidos. Incluye progresión de personajes, armas únicas y un lore profundo que expande la mitología de las Tierras Intermedias. Con gráficos impresionantes y dificultad ajustable para principiantes y expertos, ofrece una experiencia desafiante y adictiva. Lanzamiento previsto para Q2 2026.</p>
+            </article>
+
+            <article class="articulos">
+                <div class="meta">
+                    <span class="tag">RPG</span>
+                    <span class="launch-date">Próximo: 2026</span>
+                </div>
+                <h2>🌌 Clair Obscur: Expedition 33</h2>
+                <img src="images/expedition.jpeg" alt="Clair Obscur: Expedition 33" class="game-image">
+                <p>Clair Obscur: Expedition 33 es un RPG por turnos desarrollado por un talentoso autor francés, que combina surrealismo con combate estratégico inspirado en Final Fantasy. Los jugadores exploran mundos oníricos llenos de misterios, resuelven puzzles intrincados y participan en batallas épicas por turnos. La narrativa es innovadora, explorando temas profundos de identidad y realidad, con personajes carismáticos y giros inesperados. Incluye artes visuales únicos, una banda sonora envolvente y mecánicas de exploración no lineal. Con un enfoque en la inmersión y la creatividad, promete sacudir el género RPG. Uno de los títulos más esperados para 2026.</p>
+            </article>
+
+            <article class="articulos" id="ghost-yotei">
+                <div class="meta">
+                    <span class="tag">Aventura</span>
+                    <span class="launch-date">Próximo: 2026</span>
+                </div>
+                <h2>🧭 Ghost of Yōtei</h2>
+                <img src="images/ghost.jpeg" alt="Ghost of Yōtei" class="game-image">
+                <p>Ghost of Yōtei es la secuela espiritual de Ghost of Tsushima, desarrollada por Sucker Punch, ambientada en el norte helado de Japón. Los jugadores controlan a una nueva protagonista samurái, explorando paisajes nevados y bosques densos llenos de peligros. El combate combina sigilo y acción directa, con mecánicas de parry y contraataques precisos. Incluye misiones secundarias profundas, interacción con NPCs y una narrativa épica sobre honor y venganza. Gráficos de alta calidad, con climas dinámicos y una banda sonora emotiva. Ofrece una experiencia inmersiva que captura el espíritu samurái, similar a su predecesor pero con innovaciones frescas. Lanzamiento esperado para 2026.</p>
+            </article>
+
+        </section>
+
+        <aside>
+            <h2>Buscar</h2>
+            <form class="search-wrap" onsubmit="return false;">
+                <input type="text" placeholder="Buscar juego..." autocomplete="off">
+                <button class="btn-buscar" type="submit">Buscar</button>
+                <ul class="search-suggestions" aria-label="Sugerencias de videojuegos"></ul>
+            </form>
+
+            <h2>En el radar</h2>
+            <ul class="aside-list">
+                <li><a href="index.html#elden-ring-nightreign"><strong>Elden Ring Nightreign</strong><span>Co-op roguelike · Q2 2026</span></a></li>
+                <li><a href="index.html#ghost-yotei"><strong>Ghost of Yōtei</strong><span>Aventura · 2026</span></a></li>
+                <li><a href="pc.html#hollow-knight-silksong"><strong>Hollow Knight: Silksong</strong><span>Indie · TBD</span></a></li>
+                <li><a href="accion.html#marathon"><strong>Marathon</strong><span>Shooter · Q3 2026</span></a></li>
+                <li><a href="pc.html#fable"><strong>Fable</strong><span>RPG · 2026</span></a></li>
+            </ul>
+        </aside>
+
+        <div class="clearfix"></div>
+    </div>
+
+    <footer>
+        El Rincón del Juego &copy; 2026
+    </footer>
+
+</div>
+
+<script src="complementos.js"></script>
+</body>
+</html>
